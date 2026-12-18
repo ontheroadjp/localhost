@@ -1,0 +1,15 @@
+# Python
+backend/.venv/
+**/__pycache__/
+backend/.pytest_cache/
+backend/.ruff_cache/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Misc
+.DS_Store
+.env
